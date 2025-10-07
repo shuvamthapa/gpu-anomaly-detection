@@ -1,0 +1,5 @@
+PCAP,Model,Device,Windows,Anomalies,Total time (s),Throughput (windows/s),Avg inference (ms/window),Log file
+/home/shuvtha/gpu_pipeline_project/data/cic17.pcap,AE,cuda,46875,0,1123.801,41.71,2.096,logs_ae_gpu.txt
+/home/shuvtha/gpu_pipeline_project/data/cic17.pcap,AE,cpu,46875,0,1887.438,24.84,15.025,logs_ae_cpu.txt
+/home/shuvtha/gpu_pipeline_project/data/cic17.pcap,VAE,cuda,46875,0,1366.926,34.29,2.531,logs_vae_gpu.txt
+/home/shuvtha/gpu_pipeline_project/data/cic17.pcap,VAE,cpu,46875,0,1896.285,24.72,15.562,logs_vae_cpu.txt

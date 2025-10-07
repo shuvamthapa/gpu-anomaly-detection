@@ -1,0 +1,57 @@
+nohup: ignoring input
+/home/shuvtha/miniconda/envs/nad/lib/python3.10/site-packages/lightning_fabric/utilities/cloud_io.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+🟢 Using device: cpu | CuPy available: True
+[50] score=0.060694 thr=0.034800 -> ANOM
+[100] score=0.063659 thr=0.034800 -> ANOM
+[150] score=0.053221 thr=0.034800 -> ANOM
+[200] score=0.066369 thr=0.086858 -> OK
+[250] score=0.061395 thr=0.086379 -> OK
+[300] score=0.053431 thr=0.086445 -> OK
+[350] score=0.055644 thr=0.085766 -> OK
+[400] score=0.060819 thr=0.086331 -> OK
+[450] score=0.056282 thr=0.085199 -> OK
+[500] score=0.058362 thr=0.084674 -> OK
+[550] score=0.044472 thr=0.082050 -> OK
+[600] score=0.062664 thr=0.080790 -> OK
+[650] score=0.059251 thr=0.079911 -> OK
+[700] score=0.062108 thr=0.078712 -> OK
+[750] score=0.058831 thr=0.077213 -> OK
+[800] score=0.054150 thr=0.075702 -> OK
+[850] score=0.060795 thr=0.074837 -> OK
+[900] score=0.058320 thr=0.072130 -> OK
+[950] score=0.061973 thr=0.071761 -> OK
+[1000] score=0.064999 thr=0.070300 -> OK
+[1050] score=0.054146 thr=0.069682 -> OK
+[1100] score=0.062965 thr=0.069501 -> OK
+[1150] score=0.062238 thr=0.069479 -> OK
+[1200] score=0.061829 thr=0.069270 -> OK
+[1250] score=0.055816 thr=0.069173 -> OK
+[1300] score=0.057595 thr=0.069332 -> OK
+[1350] score=0.060410 thr=0.069392 -> OK
+[1400] score=0.062236 thr=0.069274 -> OK
+[1450] score=0.052074 thr=0.069893 -> OK
+[1500] score=0.063649 thr=0.070056 -> OK
+[1550] score=0.061330 thr=0.070640 -> OK
+[1600] score=0.059114 thr=0.070540 -> OK
+[1650] score=0.059517 thr=0.070644 -> OK
+[1700] score=0.063211 thr=0.070547 -> OK
+[1750] score=0.060002 thr=0.070744 -> OK
+[1800] score=0.061650 thr=0.070529 -> OK
+[1850] score=0.063219 thr=0.070683 -> OK
+[1900] score=0.059665 thr=0.071307 -> OK
+[1950] score=0.052023 thr=0.071417 -> OK
+[2000] score=0.053432 thr=0.071917 -> OK
+
+==== Adaptive Pipeline Report ====
+PCAP:         /home/shuvtha/gpu_pipeline_project/data/cic17.pcap
+Model:        VAE
+Device:       cpu
+Windows:      2000
+Anomalies:    227
+Total time:   76.781 s
+Throughput:   26.05 windows/s
+Avg infer:    12.084 ms/window
+Avg thr:      0.070720
+==================================
+💾 Saved per-window metrics to logs_vae_cpu_adaptive.csv

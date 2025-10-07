@@ -1,0 +1,18 @@
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore datasets and huge PCAPs
+*.pcap
+*.zip
+*.npz
+data/
+report_artifacts/
+
+# Ignore environment and logs
+miniconda*/
+*.log
+lightning_logs/
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
