@@ -175,9 +175,3 @@ If you use this work, cite:
 
 ---
 
-## ⚠️ License
-
-MIT License – free to use with attribution.
-
-
-Would you like me to include a **figure of the pipeline architecture** (like a simple flow diagram) in the README as well?
